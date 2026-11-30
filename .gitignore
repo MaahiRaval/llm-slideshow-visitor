@@ -1,0 +1,43 @@
+
+# Environment and secret files
+.env
+.env.*
+!.env.example
+
+# SQLite database and temporary files
+/database/*.db
+/database/*.db-wal
+/database/*.db-shm
+/database/*.sqlite
+/database/*.sqlite3
+
+# Uploaded visitor photos - keep the folder, not the photos
+/uploads/*
+!/uploads/.gitkeep
+
+# Keep database folder in GitHub
+!/database/.gitkeep
+
+# PHP error and application logs
+*.log
+error_log
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VS Code and IDE settings
+.vscode/
+.idea/
+
+# Dependencies (if added in future)
+vendor/
+node_modules/
